@@ -52,9 +52,14 @@ h1, h2, h3, h4, h5, h6, .subtag,
   font-weight: 800;
 }
 
-footer .wttlinks .navlink:hover {
-  color: var(--mainpink);
-  background-color: var(--mainyellow);
+footer .wttlinks .navlink:hover,
+footer .wttlinks .navlink:focus,
+footer .wttlinks .navlink:focus-visible,
+footer .wttlinks .navlink:active {
+  color: var(--mainpink) !important;
+  background-color: var(--mainyellow) !important;
+  outline: none !important;
+  box-shadow: none !important;
   border-radius: 8px;
   padding: 2px 8px !important;
   font-weight: 800;
