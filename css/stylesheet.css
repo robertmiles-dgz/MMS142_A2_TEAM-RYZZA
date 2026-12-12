@@ -132,20 +132,15 @@ h1, h2, h3, h4, h5, h6, .subtag,
 .viewbtn {
   display: inline-block;
   text-decoration: none;
-  margin-top: 10px;
-  background-color: transparent !important;
-  border: none !important;
-  border-radius: 0 !important;
-  padding: 0 !important;
+  transition: transform 0.15s ease;
 }
 
 .viewbtn-img {
   display: block;
-  width: 110px;
-  max-width: 100%;
+  max-width: 120px;
+  width: 100%;
   height: auto;
-  margin: 0 auto;
-  transition: transform 0.15s ease;
+  margin-top: 10px;
 }
 
 .viewbtn:hover .viewbtn-img {
@@ -287,84 +282,3 @@ h1, h2, h3, h4, h5, h6, .subtag,
   border-radius: 18px;
   box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
 }
-
-body.legal-page {
-  background-color: white;
-}
-
-.legal-banner {
-  background-color: #BFD4FB;
-  height: 178px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-.legal-title {
-  color: #3C5C9A;
-  font-size: 65px;
-  font-weight: 700;
-  margin: 0;
-}
-
-.legal-main {
-  padding: 30px 50px 60px 50px;
-}
-
-.legal-main p,
-.legal-main li {
-  color: black;
-  font-family: 'Inter', sans-serif;
-  font-size: 16px;
-  font-weight: 400;
-  line-height: 1.2;
-  text-align: justify;
-}
-
-.legal-main p.legal-updated {
-  font-style: italic;
-  font-weight: 500;
-  text-align: left;
-  margin-bottom: 28px;
-}
-
-.legal-main p.legal-intro {
-  text-align: center;
-}
-
-.legal-main h2 {
-  color: #93ABD9;
-  font-family: 'Urbanist', sans-serif !important;
-  font-size: 36px;
-  font-weight: 600;
-  text-transform: uppercase;
-  margin: 36px 0 12px 0;
-  padding-left: 10px;
-}
-
-.legal-main ul {
-  padding-left: 35px;
-  margin-bottom: 16px;
-}
-
-.legal-main li {
-  margin-bottom: 6px;
-}
-
-.legal-main a {
-  color: black;
-  font-weight: 600;
-}
-
-.contact-hero {
-  background-color: white;
-  background-image: url('../images/contact-hero.png');
-  background-repeat: no-repeat;
-  background-position: center;
-  background-size: auto 100%;
-  min-height: 261px;
-  padding: 40px 15px;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify
