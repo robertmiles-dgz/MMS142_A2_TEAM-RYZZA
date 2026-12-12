@@ -17,7 +17,7 @@ body {
 }
 
 header, nav, footer,
-h1, h2, h3, h4, h5, h6, .subtag
+h1, h2, h3, h4, h5, h6, .subtag,
 .wtt, .homeprice, .t-name, .t-price, .options,
 .sizes, .qtys,
 .viewbtn, .seeshirts {
@@ -448,6 +448,8 @@ body.legal-page {
   max-width: 498px;
   height: 30px;
   background-color: white;
+  color: #000000;
+  color-scheme: light;
   border: none;
   border-radius: 15px;
   padding: 0 14px;
