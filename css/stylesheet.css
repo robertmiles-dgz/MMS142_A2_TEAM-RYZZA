@@ -20,7 +20,7 @@ header, nav, footer,
 h1, h2, h3, h4, h5, h6, .subtag,
 .wtt, .homeprice, .t-name, .t-price, .options,
 .sizes, .qtys,
-.viewbtn-link, .seeshirts {
+.seeshirts {
   font-family: 'Urbanist', sans-serif !important;
 }
 
@@ -133,14 +133,17 @@ h1, h2, h3, h4, h5, h6, .subtag,
   display: inline-block;
   text-decoration: none;
   margin-top: 10px;
+  line-height: 0;
 }
 
 .viewbtn-img {
-  display: block;
-  max-width: 115px;
-  width: 100%;
+  display: inline-block;
+  width: 110px;
+  max-width: 100%;
   height: auto;
-  margin: 0 auto;
+  object-fit: contain;
+  background: transparent;
+  border-radius: 0;
   transition: transform 0.15s ease;
 }
 
