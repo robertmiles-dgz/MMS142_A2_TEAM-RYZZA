@@ -10,6 +10,15 @@
   --bs-body-font-family: 'Inter', sans-serif;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
+#shop,
+#about {
+  scroll-margin-top: 85px;
+}
+
 body {
   font-family: 'Inter', sans-serif !important;
   background-color: var(--mainyellow);
