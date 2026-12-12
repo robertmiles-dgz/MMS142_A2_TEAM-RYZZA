@@ -10,15 +10,6 @@
   --bs-body-font-family: 'Inter', sans-serif;
 }
 
-html {
-  scroll-behavior: smooth;
-}
-
-#shop,
-#about {
-  scroll-margin-top: 85px;
-}
-
 body {
   font-family: 'Inter', sans-serif !important;
   background-color: var(--mainyellow);
@@ -29,7 +20,7 @@ header, nav, footer,
 h1, h2, h3, h4, h5, h6, .subtag,
 .wtt, .homeprice, .t-name, .t-price, .options,
 .sizes, .qtys,
-.viewbtn, .seeshirts {
+.seeshirts {
   font-family: 'Urbanist', sans-serif !important;
 }
 
@@ -138,22 +129,26 @@ h1, h2, h3, h4, h5, h6, .subtag,
   object-fit: contain;
 }
 
-.viewbtn {
-  background-color: var(--graych);
-  color: #ffffff;
-  border-radius: 999px;
-  padding: 4px 26px;
-  font-size: 0.85rem;
-  font-style: italic;
-  font-weight: 600;
-  text-decoration: none;
+.viewbtn-link {
   display: inline-block;
+  text-decoration: none;
   margin-top: 10px;
+  line-height: 0;
 }
 
-.viewbtn:hover {
-  background-color: #363632;
-  color: #ffffff;
+.viewbtn-img {
+  display: inline-block;
+  width: 110px;
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
+  background: transparent;
+  border-radius: 0;
+  transition: transform 0.15s ease;
+}
+
+.viewbtn-img:hover {
+  transform: scale(1.05);
 }
 
 .hometitle {
