@@ -121,6 +121,7 @@ h1, h2, h3, h4, h5, h6, .subtag,
   max-width: 260px;
   margin: 0 auto;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
 }
 
 .t-card-img {
@@ -138,9 +139,9 @@ h1, h2, h3, h4, h5, h6, .subtag,
 
 .viewbtn-img {
   display: inline-block;
-  width: 110px;
-  max-width: 100%;
-  height: auto;
+  width: 100px !important;
+  max-width: 100px !important;
+  height: auto !important;
   object-fit: contain;
   background: transparent;
   border-radius: 0;
