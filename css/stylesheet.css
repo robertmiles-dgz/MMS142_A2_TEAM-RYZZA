@@ -52,6 +52,11 @@ h1, h2, h3, h4, h5, h6, .subtag,
   font-weight: 800;
 }
 
+footer .wttlinks .navlink:hover {
+  color: var(--mainyellow);
+  font-weight: 800;
+}
+
 .topbtns {
   height: 41px;
   width: auto;
