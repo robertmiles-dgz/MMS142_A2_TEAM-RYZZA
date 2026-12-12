@@ -29,7 +29,7 @@ header, nav, footer,
 h1, h2, h3, h4, h5, h6, .subtag,
 .wtt, .homeprice, .t-name, .t-price, .options,
 .sizes, .qtys,
-.seeshirts {
+.viewbtn, .seeshirts {
   font-family: 'Urbanist', sans-serif !important;
 }
 
@@ -58,19 +58,6 @@ h1, h2, h3, h4, h5, h6, .subtag,
 .wttlinks .navlink:hover,
 .wttlinks .navlink.active {
   color: #9e3f7b;
-  font-weight: 800;
-}
-
-footer .wttlinks .navlink:hover,
-footer .wttlinks .navlink:focus,
-footer .wttlinks .navlink:focus-visible,
-footer .wttlinks .navlink:active {
-  color: var(--mainpink) !important;
-  background-color: var(--mainyellow) !important;
-  outline: none !important;
-  box-shadow: none !important;
-  border-radius: 8px;
-  padding: 2px 8px !important;
   font-weight: 800;
 }
 
@@ -151,26 +138,22 @@ footer .wttlinks .navlink:active {
   object-fit: contain;
 }
 
-.viewbtn-link {
-  display: inline-block;
+.viewbtn {
+  background-color: var(--graych);
+  color: #ffffff;
+  border-radius: 999px;
+  padding: 4px 26px;
+  font-size: 0.85rem;
+  font-style: italic;
+  font-weight: 600;
   text-decoration: none;
-  margin-top: 10px;
-  line-height: 0;
-}
-
-.viewbtn-img {
   display: inline-block;
-  width: 110px;
-  max-width: 100%;
-  height: auto;
-  object-fit: contain;
-  background: transparent;
-  border-radius: 0;
-  transition: transform 0.15s ease;
+  margin-top: 10px;
 }
 
-.viewbtn-img:hover {
-  transform: scale(1.05);
+.viewbtn:hover {
+  background-color: #363632;
+  color: #ffffff;
 }
 
 .hometitle {
