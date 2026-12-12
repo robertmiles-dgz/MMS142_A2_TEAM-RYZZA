@@ -130,21 +130,21 @@ h1, h2, h3, h4, h5, h6, .subtag,
 }
 
 .viewbtn {
-  display: inline-block;
+  background-color: var(--graych);
+  color: #ffffff;
+  border-radius: 999px;
+  padding: 4px 26px;
+  font-size: 0.85rem;
+  font-style: italic;
+  font-weight: 600;
   text-decoration: none;
-  transition: transform 0.15s ease;
-}
-
-.viewbtn-img {
-  display: block;
-  width: 120px;
-  max-width: 100%;
-  height: auto;
+  display: inline-block;
   margin-top: 10px;
 }
 
-.viewbtn:hover .viewbtn-img {
-  transform: scale(1.05);
+.viewbtn:hover {
+  background-color: #363632;
+  color: #ffffff;
 }
 
 .hometitle {
