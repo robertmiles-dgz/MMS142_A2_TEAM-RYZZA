@@ -130,21 +130,26 @@ h1, h2, h3, h4, h5, h6, .subtag,
 }
 
 .viewbtn {
-  background-color: var(--graych);
-  color: #ffffff;
-  border-radius: 999px;
-  padding: 4px 26px;
-  font-size: 0.85rem;
-  font-style: italic;
-  font-weight: 600;
-  text-decoration: none;
   display: inline-block;
+  text-decoration: none;
   margin-top: 10px;
+  background-color: transparent !important;
+  border: none !important;
+  border-radius: 0 !important;
+  padding: 0 !important;
 }
 
-.viewbtn:hover {
-  background-color: #363632;
-  color: #ffffff;
+.viewbtn-img {
+  display: block;
+  width: 110px;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto;
+  transition: transform 0.15s ease;
+}
+
+.viewbtn:hover .viewbtn-img {
+  transform: scale(1.05);
 }
 
 .hometitle {
@@ -362,212 +367,4 @@ body.legal-page {
   display: flex;
   flex-direction: column;
   align-items: center;
-  justify-content: center;
-  text-align: center;
-}
-
-.contact-title {
-  background-color: #F2619C;
-  color: transparent;
-  -webkit-background-clip: text;
-  background-clip: text;
-  text-shadow: 0px 3px 3px rgba(243, 158, 200, 0.9);
-  font-size: 64px;
-  font-weight: 700;
-  margin: 0 0 4px 0;
-}
-
-.contact-sub {
-  color: #E7BEF8;
-  text-shadow:
-    -0.5px 0 #F2619C,
-    0.5px 0 #F2619C,
-    0 -0.5px #F2619C,
-    0 0.5px #F2619C,
-    0 4px 4px rgba(0, 0, 0, 0.25);
-  font-family: 'Inter', sans-serif !important;
-  font-size: 25px;
-  font-style: italic;
-  font-weight: 600;
-  max-width: 680px;
-  margin: 0;
-}
-
-.contact-area {
-  background-color: #EDE986;
-  padding: 35px 15px 30px 15px;
-}
-
-.contact-grid {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 54px;
-  justify-content: center;
-  align-items: flex-start;
-}
-
-.contact-form {
-  width: 517px;
-  max-width: 100%;
-}
-
-.contact-cards {
-  width: 282px;
-  max-width: 100%;
-}
-
-.contact-heading {
-  color: black;
-  font-size: 40px;
-  font-weight: 700;
-  margin: 0;
-}
-
-.contact-intro {
-  color: black;
-  font-family: 'Inter', sans-serif;
-  font-size: 13px;
-  font-style: italic;
-  font-weight: 600;
-  margin-bottom: 16px;
-}
-
-.contact-label {
-  display: block;
-  color: black;
-  font-family: 'Urbanist', sans-serif;
-  font-size: 20px;
-  font-weight: 700;
-  padding-left: 7px;
-  margin-bottom: 2px;
-}
-
-.contact-input {
-  display: block;
-  width: 100%;
-  max-width: 498px;
-  height: 30px;
-  background-color: white;
-  color: #000000;
-  color-scheme: light;
-  border: none;
-  border-radius: 15px;
-  padding: 0 14px;
-  margin-bottom: 10px;
-}
-
-textarea.contact-input {
-  height: 104px;
-  padding: 8px 14px;
-}
-
-.contact-send {
-  width: 109px;
-  height: 31px;
-  background-color: #93ABD9;
-  color: white;
-  border: none;
-  border-radius: 15px;
-  box-shadow: 0 4px 4px rgba(0, 0, 0, 0.25);
-  font-family: 'Inter', sans-serif;
-  font-size: 15px;
-  margin-top: 6px;
-}
-
-.contact-send:hover {
-  background-color: #7f98c8;
-}
-
-.contact-card {
-  background-color: white;
-  border-radius: 10px;
-  box-shadow: 0 4px 4px rgba(0, 0, 0, 0.25);
-  min-height: 138px;
-  padding: 18px 12px;
-  text-align: center;
-  margin-bottom: 14px;
-}
-
-.contact-card img {
-  width: 55px;
-  height: auto;
-  display: block;
-  margin: 0 auto 2px auto;
-}
-
-.contact-card h3 {
-  color: #93ABD9;
-  font-size: 20px;
-  font-weight: 700;
-  margin: 0;
-}
-
-.contact-card p,
-.contact-card a {
-  color: black;
-  font-family: 'Urbanist', sans-serif;
-  font-size: 14px;
-  font-weight: 400;
-  margin: 0;
-}
-
-.contact-card a {
-  font-style: italic;
-  text-decoration: underline;
-}
-
-@media (max-width: 767px) {
-  .legal-title {
-    font-size: 40px;
-  }
-
-  .legal-main {
-    padding: 20px 20px 40px 20px;
-  }
-
-  .legal-main p,
-  .legal-main li {
-    font-size: 18px;
-  }
-
-  .legal-main h2 {
-    font-size: 24px;
-  }
-
-  .contact-title {
-    font-size: 40px;
-  }
-
-  .contact-sub {
-    font-size: 18px;
-  }
-
-  .contact-grid {
-    gap: 24px;
-  }
-}
-
-@media (min-width: 768px) {
-  .about-area .row {
-    align-items: stretch !important;
-  }
-
-  .about-area .row > :has(> .mowdelspic) {
-    display: flex;
-    flex-direction: column;
-  }
-
-  .about-area .mowdelspic {
-    flex: 1 1 0;
-    height: 0;
-    min-height: 310px;
-  }
-}
-
-.about-area .mowdelspic[src$="image1.png"] {
-  object-position: center 28%;
-}
-
-.about-area .mowdelspic[src$="image2.png"] {
-  object-position: center 30%;
-}
+  justify
